@@ -60,6 +60,55 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
+
+/* Refined storefront polish */
+:root{--brand:#c9573e;--brand2:#a94330;--surface:#fff;--ring:#e6a18f}
+body{background:linear-gradient(180deg,#fbfaf7 0%,var(--paper) 46%,#f3f1eb 100%)}
+header{box-shadow:0 8px 28px #171a2008}
+nav a{position:relative;padding:8px 0;transition:color .2s ease}
+nav a:after{content:"";position:absolute;left:0;right:100%;bottom:1px;height:2px;background:var(--brand);transition:right .2s ease}
+nav a:hover:after,nav a:focus-visible:after{right:0}
+.hero{padding-top:38px}
+.hero-panel{min-height:535px;box-shadow:0 24px 65px #17201d24}
+.hero-copy{max-width:700px}
+.hero h1{max-width:620px;text-wrap:balance}
+.hero p{font-size:15px}
+.benefits{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:13px 10px;margin-top:20px;box-shadow:0 10px 35px #171a2008}
+.benefit{border-right-color:#efede8}
+.section{padding-top:55px;padding-bottom:55px}
+.section-head{margin-bottom:27px}
+.category{box-shadow:0 5px 18px #171a2006}
+.category i{transition:transform .22s ease,background .22s ease}
+.category:hover i{transform:translateY(-3px) rotate(-5deg);background:#f4e3dc}
+.product{box-shadow:0 5px 20px #171a2007}
+.product:hover{transform:translateY(-7px);box-shadow:0 20px 42px #171a2018}
+.photo{height:255px}
+.photo img{object-position:center}
+.info{padding:15px}
+.name{font-size:13px;line-height:1.45;min-height:37px}
+.add{background:#f7f3ef;border-color:#eee5df;color:var(--ink);transition:background .2s,color .2s,border-color .2s}
+.add:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.editorial-card{box-shadow:0 12px 32px #171a2010}
+.deal{box-shadow:0 16px 40px #17201d12}
+.review{box-shadow:0 6px 20px #171a2006}
+.newsletter{box-shadow:0 18px 44px #171a2018}
+.btn:focus-visible,.icon-btn:focus-visible,.filter:focus-visible,.category:focus-visible,.add:focus-visible,.wish:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e7a18e;outline-offset:3px}
+html[data-theme="dark"] body{background:linear-gradient(180deg,#151b23 0%,var(--paper) 55%,#0d1117 100%)}
+html[data-theme="dark"] .benefits{background:#1b222b;border-color:var(--line)}
+html[data-theme="dark"] .category:hover i{background:#3a2929}
+html[data-theme="dark"] .add{background:#252d37;border-color:#39424e}
+html[data-theme="dark"] .add:hover{background:var(--brand);border-color:var(--brand);color:#171a20}
+@media(max-width:720px){
+ .hero{padding-top:20px}
+ .hero-panel{min-height:455px}
+ .benefits{margin-top:12px;padding:8px 6px}
+ .section{padding-top:37px;padding-bottom:37px}
+ .photo{height:clamp(155px,44vw,220px)}
+ .info{padding:11px}
+ .name{font-size:11px;min-height:34px}
+}
+@media(prefers-reduced-motion:reduce){.category i,.product,.photo img,nav a:after{transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -68,7 +117,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
 <nav aria-label="Main navigation"><a href="#top">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#story">Our edit</a><a href="#reviews">Reviews</a></nav>
-<div class="tools"><label class="search" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" type="search" placeholder="Find your favourite"></label><button class="icon-btn" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme"><i class="fa-solid fa-moon"></i></button><button class="icon-btn" id="wishlistTop" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button><button class="icon-btn" id="cartButton" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="count" id="cartCount">0</span></button></div>
+<div class="tools"><label class="search" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" type="search" placeholder="Find your favourite"></label><button class="icon-btn" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme"><i class="fa-solid fa-moon"></i></button><button class="icon-btn" id="wishlistTop" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button><button class="icon-btn" id="cartButton" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="count" id="cartCount" aria-live="polite" aria-atomic="true">0</span></button></div>
 </div><nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="#top">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#story">Our edit</a><a href="#reviews">Reviews</a></nav></header>
 <main id="top">
 <section class="hero"><div class="container"><div class="hero-panel"><div class="hero-copy"><span class="eyebrow">THE GOOD THINGS EDIT · 2026</span><h1>Find your<br>next <span>favourite.</span></h1><p>Thoughtful finds, everyday icons and little luxuries. Explore a collection made to make the everyday feel a little more special.</p><a class="btn primary" href="#products">Explore the collection <i class="fa-solid fa-arrow-right"></i></a><div class="hero-note">✦ &nbsp; Loved by <strong>12k+ happy shoppers</strong></div></div></div></div></section>
@@ -78,7 +127,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 <section class="section" id="story"><div class="container"><div class="section-head"><div><span class="kicker">A LITTLE INSPIRATION</span><h2>Make room for good things.</h2><p class="sub">Considered collections for every corner of your life.</p></div></div><div class="editorial"><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Curated fashion collection" loading="lazy"><div class="editorial-copy"><small>WEAR IT WELL</small><h3>Everyday, elevated.</h3><span>Discover the edit →</span></div></a><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85" alt="Beautiful home details" loading="lazy"><div class="editorial-copy"><small>LIVE BEAUTIFULLY</small><h3>Details make a home.</h3><span>Find your little luxuries →</span></div></a></div></div></section>
 <section class="section" id="deals"><div class="container"><div class="deal"><div class="deal-copy"><span class="kicker">THE CAN'T-MISS MOMENT</span><h2>A little tech.<br>A lot of magic.</h2><p>Powerful performance meets beautifully simple design. Make this week's standout find yours.</p><div class="deal-price">$999 <del>$1,199</del></div><div class="timer"><div class="time"><b id="hours">23</b><small>Hours</small></div><div class="time"><b id="minutes">59</b><small>Mins</small></div><div class="time"><b id="seconds">59</b><small>Secs</small></div></div><button class="btn primary" id="dealButton">Add the deal to bag →</button></div><div class="deal-photo"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1100&q=85" alt="Premium laptop on a desk" loading="lazy"></div></div></div></section>
 <section class="section" id="reviews"><div class="container"><div class="section-head"><div><span class="kicker">KIND WORDS</span><h2>Good things get shared.</h2><p class="sub">A few notes from the NexusShop community.</p></div></div><div class="reviews"><article class="review"><div class="stars">★★★★★</div><blockquote>“Beautifully curated products and a really smooth shopping experience. My new favourite place to browse.”</blockquote><div class="person">Olivia Bennett<small>Verified customer</small></div></article><article class="review"><div class="stars">★★★★★</div><blockquote>“The quality exceeded my expectations. Everything arrived quickly and felt thoughtfully packaged.”</blockquote><div class="person">James Wilson<small>Verified customer</small></div></article><article class="review"><div class="stars">★★★★★</div><blockquote>“Easy to find what I needed, lovely design, and genuinely helpful service. I'll definitely be back.”</blockquote><div class="person">Sophia Carter<small>Verified customer</small></div></article></div></div></section>
-<section class="section"><div class="container"><div class="newsletter"><div><span class="kicker">A GOOD EMAIL, OCCASIONALLY</span><h2>Stay Connect with us.</h2><p>Fresh finds, thoughtful ideas and 10% off your first order.</p></div><div><form id="newsletterForm"><input id="newsletterEmail" type="email" placeholder="Your email address" aria-label="Your email address" required><button class="btn primary" type="submit">Count me in →</button></form><div class="message" id="newsletterMessage" role="status"></div></div></div></div></section>
+<section class="section"><div class="container"><div class="newsletter"><div><span class="kicker">A GOOD EMAIL, OCCASIONALLY</span><h2>Stay connected with us.</h2><p>Fresh finds, thoughtful ideas and 10% off your first order.</p></div><div><form id="newsletterForm"><input id="newsletterEmail" type="email" placeholder="Your email address" aria-label="Your email address" required><button class="btn primary" type="submit">Count me in →</button></form><div class="message" id="newsletterMessage" role="status"></div></div></div></div></section>
 </main>
 <footer><div class="container"><div class="footer-grid"><div class="footer-about"><a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a><p>Good finds for good days. Discover thoughtful essentials, everyday favourites and a little inspiration for wherever life takes you.</p></div><div class="footer-col"><b>Explore</b><a href="#products">New arrivals</a><a href="#categories">Categories</a><a href="#deals">Special offers</a><a href="#story">Our edit</a></div><div class="footer-col"><b>Customer care</b><a href="#reviews">Reviews</a><a href="#top">Shipping & delivery</a><a href="#top">Returns & exchanges</a><a href="#top">Contact us</a></div><div class="footer-col"><b>Say hello</b><a href="mailto:hello@nexusshop.example">hello@nexusshop.example</a><a href="#top">Monday – Friday</a><a href="#top">9:00 AM – 6:00 PM</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> NexusShop. All good things reserved.</span><span>Made for the everyday.</span></div></div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
