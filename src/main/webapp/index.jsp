@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eef1ff">
 <title>NexusShop — Discover your next favourite</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -108,6 +108,175 @@ html[data-theme="dark"] .add:hover{background:var(--brand);border-color:var(--br
  .name{font-size:11px;min-height:34px}
 }
 @media(prefers-reduced-motion:reduce){.category i,.product,.photo img,nav a:after{transition:none!important}}
+
+
+/* NexusShop visual refresh — indigo, cloud and citrus */
+:root{
+ --ink:#18213f;--muted:#69738f;--paper:#eef1ff;--line:#dfe4f6;
+ --brand:#6657e8;--brand2:#5042c7;--shadow:0 18px 48px #27336a18;
+ --surface:#ffffff;--max:1240px
+}
+html{background:var(--paper)}
+body{
+ background:
+  radial-gradient(ellipse at 8% 8%,#dce3ff 0,transparent 31%),
+  radial-gradient(ellipse at 92% 34%,#e4f4f0 0,transparent 28%),
+  linear-gradient(180deg,#f5f6ff 0%,#edf0ff 55%,#f6f7ff 100%);
+ color:var(--ink)
+}
+.announcement{background:#18213f;color:#e9edff;letter-spacing:.09em;padding:10px 14px}
+.announcement b{color:#c9f36b}
+header{background:#f7f8ffed;border-bottom:1px solid #dfe4f6;box-shadow:0 10px 35px #29366b0d}
+.brand{font-size:24px;color:#18213f}
+.brand i{background:linear-gradient(135deg,#786aff,#5144ce);border-radius:12px;box-shadow:0 6px 15px #6657e844}
+.brand em{color:#6657e8}
+nav{color:#626d8e}
+nav a:hover{color:#6657e8}
+.search,.icon-btn{background:#fff;border-color:#e0e4f4;box-shadow:0 4px 14px #28366a08}
+.icon-btn:hover{background:#18213f;color:#fff}
+.count{background:#c8ef69;color:#202a43}
+.hero{padding:27px 0 17px}
+.hero-panel{
+ min-height:555px;border-radius:30px;
+ background:#172044;box-shadow:0 28px 75px #18244a30
+}
+.hero-panel:before{
+ background:
+ linear-gradient(90deg,#111a3df2 0%,#18234bdc 42%,#18234b45 100%),
+ url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover
+}
+.hero-copy{max-width:690px;padding:72px 7%}
+.eyebrow{color:#c9f36b}
+.hero h1{font-size:clamp(46px,6.5vw,76px);letter-spacing:-3.8px}
+.hero h1 span{color:#c9f36b}
+.hero p{font-size:15px;color:#e0e5ff;max-width:450px}
+.primary{background:#c9f36b;color:#18213f;box-shadow:0 9px 24px #c9f36b30}
+.primary:hover{background:#b5e64e;color:#18213f}
+.hero-note{color:#d3daf5}
+.hero-note strong{color:#c9f36b}
+.benefits{
+ background:#ffffffc9;border:1px solid #e0e5f7;border-radius:20px;
+ padding:15px 10px;margin-top:17px;box-shadow:0 12px 35px #27336a0b
+}
+.benefit{border-color:#e7eaf6}
+.benefit i{background:#eef0ff;color:#6657e8;border-radius:13px}
+.benefit strong{color:#202a49}
+.benefit small{color:#77809a}
+.section{padding:56px 0}
+.kicker{color:#6657e8}
+.section h2{color:#18213f}
+.sub{color:#737d99}
+.link{color:#5d4edc}
+.category{
+ background:#fff;border:1px solid #e2e6f6;border-radius:19px;
+ box-shadow:0 7px 22px #27336a08
+}
+.category:hover{border-color:#a9a0ff;box-shadow:0 16px 34px #6657e81b}
+.category i{background:#eef0ff;color:#6657e8;border-radius:16px}
+.category strong{color:#202a49}
+.category small{color:#7b849e}
+.filter,.sort{background:#fff;border-color:#dfe4f6;color:#65708d}
+.filter.active,.filter:hover{background:#18213f;border-color:#18213f;color:#fff}
+.product{
+ background:#fff;border:1px solid #e1e6f6;border-radius:20px;
+ box-shadow:0 8px 25px #27336a09
+}
+.product:hover{box-shadow:0 20px 45px #27336a1c}
+.photo{background:#f0f2fb}
+.tag{background:#fff;color:#344064;box-shadow:0 3px 10px #18213f12}
+.tag.sale{background:#c9f36b;color:#18213f}
+.wish{color:#5c6686}
+.wish.on{color:#6657e8}
+.cat{color:#8a91a8}
+.rating{color:#e6ad43}
+.rating span{color:#8991a7}
+.price{color:#18213f}
+.add{background:#f1f2ff;border-color:#e2e4fa;color:#4c4a91}
+.add:hover{background:#6657e8;border-color:#6657e8;color:#fff}
+.empty{background:#fff;border-color:#dfe4f6}
+.editorial-card{border-radius:24px;box-shadow:0 14px 35px #1c28502a}
+.editorial-copy small{color:#c9f36b}
+.deal{background:linear-gradient(135deg,#e0e8ff,#e3f4eb);border:1px solid #d8e2f5;border-radius:26px}
+.deal-copy h2{color:#18213f}
+.deal-copy p{color:#66718b}
+.deal-price{color:#18213f}
+.time{background:#fff;border:1px solid #e0e7f3}
+.time b{color:#18213f}
+.review{background:#fff;border:1px solid #e1e6f6;border-radius:19px}
+.review blockquote{color:#56617f}
+.person{color:#202a49}
+.newsletter{
+ background:linear-gradient(120deg,#18213f,#303b70 72%,#5144b5);
+ border:1px solid #46518a;border-radius:26px;
+ box-shadow:0 22px 48px #1a28552c
+}
+.newsletter .kicker{color:#c9f36b}
+.newsletter h2{color:#fff}
+.newsletter p{color:#d1d8f4}
+.newsletter input{background:#ffffff15;border-color:#737da8;color:#fff}
+.newsletter input::placeholder{color:#d2d8ed}
+.message{color:#c9f36b}
+footer{color:#202a49}
+.footer-about p,.footer-col a{color:#74809e}
+.footer-col a:hover{color:#6657e8}
+.footer-bottom{border-color:#dce2f3;color:#818aa4}
+.toast{background:#18213f;color:#fff;box-shadow:0 12px 35px #18213f40}
+.mobile-nav{background:#f8f9ff;border-color:#dfe4f6}
+.mobile-nav a{color:#354064}
+html[data-theme="dark"]{
+ --ink:#f0f2ff;--muted:#a6b0d0;--paper:#11172c;--line:#303a60;
+ --brand:#9a8cff;--brand2:#7d6df0;--surface:#1b2442;
+ --shadow:0 18px 48px #0005
+}
+html[data-theme="dark"] body{
+ background:radial-gradient(ellipse at 10% 5%,#252d57 0,transparent 34%),
+ linear-gradient(180deg,#151c35,#101629 70%,#151c35);color:var(--ink)
+}
+html[data-theme="dark"] header{background:#151c35ed;border-color:#303a60}
+html[data-theme="dark"] .brand,html[data-theme="dark"] .section h2,
+html[data-theme="dark"] .benefit strong,html[data-theme="dark"] .category strong,
+html[data-theme="dark"] .price,html[data-theme="dark"] .deal-copy h2,
+html[data-theme="dark"] .deal-price,html[data-theme="dark"] .time b,
+html[data-theme="dark"] .person,html[data-theme="dark"] footer{color:#f0f2ff}
+html[data-theme="dark"] nav{color:#b6c0e0}
+html[data-theme="dark"] .search,html[data-theme="dark"] .icon-btn,
+html[data-theme="dark"] .category,html[data-theme="dark"] .product,
+html[data-theme="dark"] .review,html[data-theme="dark"] .filter,
+html[data-theme="dark"] .sort,html[data-theme="dark"] .benefits,
+html[data-theme="dark"] .empty{background:#1b2442;color:#f0f2ff;border-color:#303a60}
+html[data-theme="dark"] .search input,html[data-theme="dark"] .newsletter input{color:#fff}
+html[data-theme="dark"] .benefit{border-color:#303a60}
+html[data-theme="dark"] .benefit i,html[data-theme="dark"] .category i{background:#2b315a;color:#a99cff}
+html[data-theme="dark"] .category small,html[data-theme="dark"] .sub,
+html[data-theme="dark"] .benefit small,html[data-theme="dark"] .cat,
+html[data-theme="dark"] .rating span,html[data-theme="dark"] .old,
+html[data-theme="dark"] .review blockquote,html[data-theme="dark"] .footer-about p,
+html[data-theme="dark"] .footer-col a{color:#a6b0d0}
+html[data-theme="dark"] .filter.active,html[data-theme="dark"] .filter:hover{background:#9a8cff;color:#11172c;border-color:#9a8cff}
+html[data-theme="dark"] .photo{background:#252e4d}
+html[data-theme="dark"] .add{background:#2b315a;border-color:#3a4470;color:#e9eaff}
+html[data-theme="dark"] .add:hover{background:#9a8cff;border-color:#9a8cff;color:#11172c}
+html[data-theme="dark"] .deal{background:linear-gradient(135deg,#222d50,#203b42);border-color:#344364}
+html[data-theme="dark"] .deal-copy p{color:#bdc7e1}
+html[data-theme="dark"] .time{background:#1a2340;border-color:#3b456c}
+html[data-theme="dark"] .newsletter{background:linear-gradient(120deg,#11182f,#252f5a 72%,#443a91)}
+html[data-theme="dark"] .footer-bottom{border-color:#303a60;color:#a6b0d0}
+html[data-theme="dark"] .mobile-nav{background:#1b2442;border-color:#303a60}
+html[data-theme="dark"] .mobile-nav a{color:#f0f2ff}
+html[data-theme="dark"] .icon-btn:hover{background:#9a8cff;color:#11172c}
+html[data-theme="dark"] .toast{background:#eef0ff;color:#18213f}
+@media(max-width:720px){
+ .hero{padding-top:18px}
+ .hero-panel{min-height:470px}
+ .hero-copy{padding:48px 25px}
+ .hero h1{font-size:clamp(42px,12vw,58px)}
+ .benefits{margin-top:13px;padding:9px 5px}
+ .section{padding:39px 0}
+ .category{border-radius:15px}
+ .photo{height:clamp(150px,43vw,225px)}
+ .newsletter{border-radius:21px}
+}
+@media(prefers-reduced-motion:reduce){.product,.category,.editorial-card img,.hero .btn{transition:none!important}}
 
 </style>
 </head>
